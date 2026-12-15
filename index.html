@@ -45,6 +45,7 @@ h1{text-align:center}.slogan{text-align:center}
 .trail ol{display:grid;grid-template-columns:repeat(8,1fr);list-style:none;margin:0;padding:0;text-align:center;font-size:.75rem}
 .trail li{border-top:3px dashed var(--line);padding-top:4px;color:var(--soft)}
 .trail li.on{border-top:3px solid var(--mark);color:var(--ink);font-weight:700}
+.wa{background:#1faa61;border-color:#1faa61;color:#06210f;font-weight:700;text-align:center}
 label{display:flex;flex-direction:column;gap:4px;font-weight:700}
 input,textarea{font:inherit;padding:10px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
 .ask{border-top:1px dashed var(--line);padding-top:10px}
@@ -123,7 +124,10 @@ h(`<span class="tag">结案 · 我现在最想看的主题</span><h1>${T[k][0]}<
 <h3>听我们的节目《儿童也有文学》</h3>
 <a class="btn primary" href="https://podcasts.apple.com/my/podcast/id1503879192" target="_blank" rel="noopener">Apple Podcasts</a>
 <a class="btn primary" href="https://open.spotify.com/show/5jb42Rg1Y2NxP9nvb2cY7R" target="_blank" rel="noopener">Spotify</a>
-<a class="btn primary" href="https://youtube.com/playlist?list=PLXWMsg8Xd8W6eGg7kMCxM4Rvu57kIeTDG" target="_blank" rel="noopener">YouTube</a>`);
+<a class="btn primary" href="https://youtube.com/playlist?list=PLXWMsg8Xd8W6eGg7kMCxM4Rvu57kIeTDG" target="_blank" rel="noopener">YouTube</a>
+<h3>加入好书侦探社听众群</h3>
+<p>第一时间知道节目的新消息。</p>
+<a class="btn wa" href="https://chat.whatsapp.com/HR3a2h11udgBEVop3ENP2x?mode=gi_t" target="_blank" rel="noopener">加入 WhatsApp 群组</a>`);
 app.querySelectorAll('.chips [data-t]').forEach(b=>b.onclick=()=>show(b.dataset.t));
 document.getElementById('re').onclick=home;
 app.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)once('book'+d.dataset.ep,'点书',{ep:d.dataset.ep,title:d.dataset.title,theme:T[k][0]})}));
